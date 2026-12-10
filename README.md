@@ -2,7 +2,7 @@
 Uncover non-obvious linkages between Combine sensor tracking and regular-season NFL game performance
 
 
-## Data
+## Datasets
 
 * combibe_results.csv
 * combine_tracking.csv
